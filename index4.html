@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинематограф 21 века - Главная</title>
+    
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.0/mdb.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Синий хедер с логотипом -->
+    <div class="bg-info text-white py-3">
+        <div class="container-fluid">
+            <a href="index4.html" class="text-white text-decoration-none fw-bold">Кинематограф 21 века</a>
+        </div>
+    </div>
+
+    <!-- Навигационное меню -->
+    <nav class="navbar navbar-expand-md bg-white navbar-light py-2">
+        <div class="container-fluid">
+            <button 
+                class="navbar-toggler me-3 border border-secondary" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="fs-4">☰</span>
+            </button>
+            <div class="collapse navbar-collapse mt-3 mt-md-0" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active bg-primary text-white px-3 py-2" href="index2.html" style="border-radius: 0 15px 0 15px !important;">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="films.html">Список фильмов</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="movie.html">О фильме</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Первый ряд блоков -->
+    <div class="container-fluid mt-3">
+        <div class="row g-3">
+            <div class="col-md-5">
+                <div class="hover-zoom">
+                    <img src="images/dune_part_two.jpg" 
+                         alt="Дюна: Часть вторая" 
+                         class="w-100 object-fit-cover" 
+                         style="height: 200px;">
+                </div>
+            </div>
+            <div class="col-md-7">
+                <div class="hover-zoom">
+                    <img src="images/oppenheimer.jpg" 
+                         alt="Оппенгеймер" 
+                         class="w-100 object-fit-cover" 
+                         style="height: 200px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Второй ряд блоков -->
+    <div class="container-fluid mt-3">
+        <div class="row g-3">
+            <div class="col-md-7">
+                <div class="hover-zoom">
+                    <img src="images/barbie.jpg" 
+                         alt="Барби" 
+                         class="w-100 object-fit-cover" 
+                         style="height: 200px;">
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="hover-zoom">
+                    <img src="images/avatar_the_way_of_water.jpg" 
+                         alt="Аватар: Путь воды" 
+                         class="w-100 object-fit-cover" 
+                         style="height: 200px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+ <!-- Первая галерея карточек -->
+<div class="container-fluid mt-5 mb-5">
+    <div class="row justify-content-evenly">
+        <div class="col-md-6 col-lg-4 col-xl">
+            <div class="card h-100 shadow-sm rounded-0 mx-auto" style="max-width: 300px;">
+                <div class="hover-zoom p-3">
+                    <img src="images/joker_folie_a_deux.jpg" 
+                         alt="Джокер" 
+                         class="card-img-top w-100 object-fit-cover rounded-0" 
+                         style="height: 150px;">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Джокер: Безумие на двоих</h5>
+                    <p class="card-text">Продолжение истории одного из самых 
+                       знаковых антигероев комиксов. Фильм исследует глубины 
+                       безумия.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 col-xl">
+            <div class="card h-100 shadow-sm rounded-0 mx-auto" style="max-width: 300px;">
+                <div class="hover-zoom p-3">
+                    <img src="images/dune_part_two_still.jpg" 
+                         alt="Дюна кадр" 
+                         class="card-img-top w-100 object-fit-cover rounded-0" 
+                         style="height: 150px;">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Дюна: Часть вторая</h5>
+                    <p class="card-text">Эпическая научно-фантастическая сага 
+                       о борьбе за Аракис продолжается с новыми поворотами 
+                       сюжета.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 col-xl">
+            <div class="card h-100 shadow-sm rounded-0 mx-auto" style="max-width: 300px;">
+                <div class="hover-zoom p-3">
+                    <img src="images/oppenheimer_still.jpg" 
+                         alt="Оппенгеймер кадр" 
+                         class="card-img-top w-100 object-fit-cover rounded-0" 
+                         style="height: 150px;">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Оппенгеймер</h5>
+                    <p class="card-text">Биографическая драма о создателе атомной 
+                       бомбы и моральном выборе учёного.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Дополнительный отступ между верхней галереей и серым блоком -->
+    <div class="my-5"></div>
+
+    <!-- Большой серый блок -->
+    <div class="container-fluid my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-xl-6">
+                <div class="card bg-secondary rounded-4 mx-auto">
+                    <div class="card-body pb-4">
+                        <div class="bg-white rounded-4 p-0 mb-3 overflow-hidden">
+                            <div class="hover-zoom">
+                                <img src="images/barbie_still.jpg" 
+                                     alt="Барби кадр" 
+                                     class="w-100 object-fit-cover rounded-0" 
+                                     style="height: 250px;">
+                            </div>
+                        </div>
+                        <h3 class="card-title text-center fw-bold mb-3">Барби (2023)</h3>
+                        <p class="card-text text-justify mb-4">
+                            Ироничная и яркая комедия Греты Гервиг о самоопределении 
+                            и принятии себя, сочетающая сатиру на поп‑культуру с тёплой 
+                            человеческой историей. Фильм стал культурным феноменом и 
+                            собрал впечатляющую кассу. Великолепная игра актёров, острый 
+                            юмор и актуальная повестка делают этот фильм одним из самых 
+                            обсуждаемых кинопроизведений года.
+                        </p>
+                        <div class="text-start">
+                            <a href="movie.html" class="btn btn-primary">Подробнее»</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Дополнительный отступ между серым блоком и нижней галереей -->
+    <div class="my-5"></div>
+
+<!-- Вторая галерея карточек -->
+<div class="container-fluid mt-5 mb-5">
+    <div class="row justify-content-evenly">
+        <div class="col-md-6 col-lg-4 col-xl">
+            <div class="card h-100 shadow-sm rounded-0 mx-auto" style="max-width: 300px;">
+                <div class="hover-zoom p-3">
+                    <img src="images/avatar_the_way_of_water.jpg" 
+                         alt="Аватар" 
+                         class="card-img-top w-100 object-fit-cover rounded-0" 
+                         style="height: 150px;">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Аватар: Путь воды</h5>
+                    <p class="card-text">Продолжение истории о планете Пандора и 
+                       её обитателях с потрясающими визуальными эффектами.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 col-xl">
+            <div class="card h-100 shadow-sm rounded-0 mx-auto" style="max-width: 300px;">
+                <div class="hover-zoom p-3">
+                    <img src="images/joker_folie_a_deux.jpg" 
+                         alt="Джокер" 
+                         class="card-img-top w-100 object-fit-cover rounded-0" 
+                         style="height: 150px;">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Джокер: Безумие на двоих</h5>
+                    <p class="card-text">Продолжение истории одного из самых 
+                       знаковых антигероев комиксов.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 col-xl">
+            <div class="card h-100 shadow-sm rounded-0 mx-auto" style="max-width: 300px;">
+                <div class="hover-zoom p-3">
+                    <img src="images/dune_part_two.jpg" 
+                         alt="Дюна" 
+                         class="card-img-top w-100 object-fit-cover rounded-0" 
+                         style="height: 150px;">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Дюна: Часть вторая</h5>
+                    <p class="card-text">Эпическая научно-фантастическая сага о 
+                       борьбе за Аракис с масштабными батальными сценами.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Footer -->
+    <footer class="mt-5 py-4 text-center bg-light">
+        <p class="mb-0">2025 | Группа: Б9123-09.03.04(3) | Разработчик: Коряковцев М. В.</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- MDBootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.0/mdb.min.js"></script>
+
+</body>
+</html>
